@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_courses" android:icon="@android:drawable/ic_menu_search" android:title="Courses"/>
+    <item android:id="@+id/nav_map" android:icon="@android:drawable/ic_menu_mapmode" android:title="Centers"/>
+    <item android:id="@+id/nav_apply" android:icon="@android:drawable/ic_menu_edit" android:title="Apply"/>
+</menu>
